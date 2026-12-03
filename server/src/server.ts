@@ -1,7 +1,10 @@
 import http from 'http';
-import app from './app';
+import app from './app/createApp';
 import dotenv from 'dotenv';
-import { initEventRuntime, shutdownEventRuntime } from './Event/runtime';
+import {
+  initEventRuntime,
+  shutdownEventRuntime,
+} from '@/infrastructure/events/runtime';
 
 dotenv.config();
 
